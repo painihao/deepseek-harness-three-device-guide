@@ -1,0 +1,16 @@
+# 日志
+*.log
+
+# 环境变量与密钥（切勿提交）
+.env
+.env.*
+*token*
+*key*
+*.pem
+credentials*
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
